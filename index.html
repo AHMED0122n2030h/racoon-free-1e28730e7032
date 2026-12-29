@@ -1,0 +1,77 @@
+<!doctype html><html lang="ar" dir="rtl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>صيدلية النور - المنيا</title><link rel="stylesheet" href="vendor/vendor.css"><style>
+:root{--a:#1B6B5A;--ink:#12161b;--mut:#5b646d;--line:#e6e9ec;--soft:#f6f7f8;--bg:#fff;--radius:16px;--maxw:1120px}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:'IBM Plex Sans Arabic',system-ui,-apple-system,"Segoe UI",Tahoma,sans-serif;font-size:17px;line-height:1.85;text-align:right}
+img{max-width:100%;display:block}
+a{color:var(--a);text-decoration:none}
+.wrap{max-width:var(--maxw);margin:0 auto;padding:0 22px}
+.rc-nav{position:sticky;top:0;z-index:20;background:rgba(255,255,255,.92);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+.rc-nav .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px;min-height:68px}
+.rc-nav b{font-size:19px}
+.rc-nav nav{display:flex;gap:22px;flex-wrap:wrap}
+.rc-nav nav a{color:var(--ink);font-size:15px;opacity:.8}
+.rc-nav nav a:hover{opacity:1;color:var(--a)}
+.rc-btn{display:inline-block;background:var(--a);color:#fff;font-weight:700;padding:13px 26px;border-radius:999px;font-size:15.5px}
+.rc-btn.ghost{background:transparent;color:var(--a);border:1.5px solid var(--a)}
+section{padding:76px 0;border-top:1px solid var(--line)}
+section:first-of-type{border-top:0}
+h1,h2,h3{line-height:1.3;margin:0 0 14px;letter-spacing:0}
+h1{font-size:clamp(32px,5vw,54px);font-weight:700}
+h2{font-size:clamp(24px,3.2vw,36px);font-weight:700}
+h3{font-size:19px;font-weight:700}
+p{margin:0 0 14px;color:var(--mut);max-width:68ch}
+.rc-hero{display:grid;grid-template-columns:1.05fr .95fr;gap:52px;align-items:center}
+.rc-hero .k{color:var(--a);font-weight:700;font-size:15px;margin-bottom:10px}
+.rc-hero img{border-radius:22px;aspect-ratio:4/3;object-fit:cover;width:100%}
+.rc-hero .row{display:flex;gap:12px;flex-wrap:wrap;margin-top:26px}
+.rc-hero.center{grid-template-columns:1fr;text-align:center;justify-items:center}
+.rc-hero.center p{margin-inline:auto}
+.rc-grid{display:grid;gap:22px;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));margin-top:34px}
+.card{border:1px solid var(--line);border-radius:var(--radius);padding:24px;background:#fff}
+.card h3{margin-bottom:8px}
+.card p{margin:0;font-size:15.5px}
+.rc-prod{border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;background:#fff;display:flex;flex-direction:column}
+.rc-prod img{aspect-ratio:4/3;object-fit:cover;width:100%}
+.rc-prod .b{padding:18px}
+.rc-prod .pr{color:var(--a);font-weight:700;margin-top:8px}
+.rc-menu{display:grid;gap:14px;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));margin-top:30px}
+.rc-item{display:flex;justify-content:space-between;gap:18px;padding:16px 0;border-bottom:1px dashed var(--line)}
+.rc-item .n{font-weight:700}
+.rc-item .d{color:var(--mut);font-size:15px;margin-top:2px}
+.rc-item .p{color:var(--a);font-weight:700;white-space:nowrap}
+.rc-gal{display:grid;gap:14px;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));margin-top:32px}
+.rc-gal img{aspect-ratio:1/1;object-fit:cover;border-radius:14px;width:100%}
+.rc-quote{background:var(--soft);border-radius:var(--radius);padding:26px}
+.rc-quote p{color:var(--ink);font-size:16.5px;margin-bottom:12px}
+.rc-quote b{color:var(--a);font-size:15px}
+.rc-price{border:1.5px solid var(--line);border-radius:var(--radius);padding:28px;display:flex;flex-direction:column;gap:10px}
+.rc-price.hi{border-color:var(--a);box-shadow:0 10px 30px rgba(0,0,0,.06)}
+.rc-price .v{font-size:30px;font-weight:700;color:var(--a)}
+.rc-price ul{margin:6px 0 18px;padding-inline-start:20px;color:var(--mut);font-size:15.5px}
+.rc-contact{display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:start}
+.rc-contact .ln{display:flex;gap:10px;margin-bottom:12px;font-size:16px}
+.rc-map{background:var(--soft);border-radius:var(--radius);min-height:280px;display:flex;align-items:center;justify-content:center;color:var(--mut);font-size:15px;text-align:center;padding:20px}
+footer.rc-ftr{background:#0f1419;color:#c9d1d9;padding:46px 0;border-top:0}
+footer.rc-ftr a{color:#fff}
+footer.rc-ftr .wrap{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap;font-size:15px}
+.rc-cta{background:var(--a);color:#fff;text-align:center}
+.rc-cta h2{color:#fff}
+.rc-cta p{color:rgba(255,255,255,.85);margin-inline:auto}
+.rc-cta .rc-btn{background:#fff;color:var(--a);margin-top:10px}
+@media(max-width:860px){.rc-hero{grid-template-columns:1fr;gap:28px}.rc-contact{grid-template-columns:1fr}section{padding:52px 0}.rc-nav nav{display:none}}
+</style></head>
+<body><div class="rc-nav"><div class="wrap"><b>صيدلية النور</b><nav><a href="#features">خدماتنا</a><a href="#products">منتجاتنا</a><a href="#faq">الأسئلة الشائعة</a><a href="#contact">تواصل معنا</a></nav></div></div><section id="hero"><div class="wrap"><div class="rc-hero center">
+    <div><div class="k">صيدلية النور</div><h1>صحة وعناية في قلب المنيا</h1><p>أدوية بروشتة، فيتامينات، مستحضرات عناية، مستلزمات أطفال، خدمة توصيل سريعة</p>
+      <div class="row"><a class="rc-btn" href="#contact">اطلب الآن عبر الواتساب</a></div>
+    </div><img src="img/lib-59e26170be0c.jpg" alt="صحة وعناية في قلب المنيا"></div></div></section><section id="about"><div class="wrap"><h2>خدماتنا</h2><p>نقدم لك أفضل رعاية صحية</p>
+    <div class="rc-grid"><div class="card"><h3>صرف الروشتة</h3><p>صيدلي مختص يشرح الجرعات</p></div><div class="card"><h3>توصيل سريع</h3><p>توصيل داخل المدينة خلال ساعات</p></div><div class="card"><h3>استشارة مجانية</h3><p>نصائح حول الأدوية والفيتامينات</p></div></div></div></section><section id="products"><div class="wrap"><h2>منتجاتنا</h2><p>نختار لك الأفضل</p>
+    <div class="rc-grid"><div class="rc-prod"><img src="img/lib-2b75dc04d0df.jpg" alt="أدوية بروشتة"><div class="b"><h3>أدوية بروشتة</h3><p>أدوية موثوقة حسب وصفة الطبيب</p></div></div><div class="rc-prod"><img src="img/lib-38803d1cc4e4.jpg" alt="فيتامينات"><div class="b"><h3>فيتامينات</h3><p>مكملات غذائية لتعزيز المناعة</p></div></div><div class="rc-prod"><img src="img/lib-d63c5686c312.jpg" alt="مستحضرات عناية بالبشرة"><div class="b"><h3>مستحضرات عناية بالبشرة</h3><p>منتجات للعناية اليومية</p></div></div><div class="rc-prod"><img src="img/lib-59e26170be0c.jpg" alt="مستلزمات أطفال"><div class="b"><h3>مستلزمات أطفال</h3><p>حليب، حفاضات، وأدوية للأطفال</p></div></div><div class="rc-prod"><img src="img/lib-2b75dc04d0df.jpg" alt="أجهزة قياس ضغط"><div class="b"><h3>أجهزة قياس ضغط</h3><p>جهاز قياس ضغط الدم المنزلي</p></div></div><div class="rc-prod"><img src="img/lib-38803d1cc4e4.jpg" alt="مطهرات"><div class="b"><h3>مطهرات</h3><p>معقمات يدوية ومنزلية</p></div></div><div class="rc-prod"><img src="img/lib-d63c5686c312.jpg" alt="مكملات غذائية"><div class="b"><h3>مكملات غذائية</h3><p>مكملات للرياضيين وصحة عامة</p></div></div></div></div></section><section id="faq"><div class="wrap"><h2>الأسئلة الشائعة</h2><div class="rc-grid"><div class="card"><h3>هل يمكنني طلب دواء بوصفة طبية عبر الإنترنت؟</h3><p>نعم، يمكنك إرسال صورة الوصفة وسنقوم بتحضيره وتوصيله</p></div><div class="card"><h3>ما هي مدة التوصيل داخل المنيا؟</h3><p>التوصيل خلال ساعتين من وقت الطلب</p></div><div class="card"><h3>هل تتوفر خدمة الدفع عند الاستلام؟</h3><p>نعم، يمكنك الدفع نقدًا عند استلام الطلب</p></div></div></div></section><section id="contact"><div class="wrap"><h2>تواصل معنا</h2>
+    <div class="rc-contact"><div>
+      
+      
+      
+      
+      <p style="margin-top:16px">العنوان: شارع النيل، المنيا. هاتف: 0123456789. واتساب: 0123456789. ساعات العمل: من 8 ص إلى 8 م</p>
+    </div><div class="rc-map">صيدلية النور</div></div></div></section><footer class="rc-ftr"><div class="wrap"><span>صيدلية النور</span><span> </span></div></footer></body></html>
